@@ -1,7 +1,7 @@
 {
-  "version": "0.76.0",
-  "package": "https://github.com/pe1ftl/callbook/releases/download/v0.76.0/callbook.zip",
-  "changelog": "Version 0.76.0 released on 2026-11-30",
+  "version": "0.77.0",
+  "package": "https://github.com/pe1ftl/callbook/releases/download/v0.77.0/callbook.zip",
+  "changelog": "Version 0.77.0 released on 2026-12-07",
   "requires": "5.0",
   "tested": "6.5"
 }
